@@ -1,4 +1,4 @@
-# About Me:
+# Hi
 SOAR-focused Security Analyst and Automation Engineer specializing in building, managing, and optimizing security orchestration workflows to improve SOC efficiency and response speed. Experienced administrator across major SOAR platforms including FortiSOAR, Swimlane, Splunk Phantom, and n8n, with hands-on work in playbook development, incident automation, and integration of security tools. Strong background in SOC operations, blue team defense, threat hunting, and DFIR, with a focus on turning manual security processes into scalable automated solutions.
 
 ## Connect With Me
