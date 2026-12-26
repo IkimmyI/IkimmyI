@@ -12,8 +12,8 @@ SOAR-focused Security Analyst and Automation Engineer specializing in building, 
 
 I regularly publish technical articles, research, and practical guides covering:
 
-* SOAR and Security Automation
-* SOC Operations
+* Automation & DevOps engineer. 
+* SOC & SOAR Operations
 * Incident Response and DFIR
 * Threat Hunting
 * Cybersecurity Labs and Walkthroughs
